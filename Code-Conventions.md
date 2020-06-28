@@ -10,7 +10,6 @@ Code convention rules (proposal):
 
 VS options (use defaults):
 * Indent is 4 spaces (vs default)
-* * Breaking a statement into multiple lines adds 2 indents (vs default)
-* * * Except if its ie. is an array, then it only adds 1 indent (vs default) **highlighted as a possible change?**
+* * Breaking a statement into multiple lines adds 1 indents (vs default) **highlighted as a possible change?**
 * curly-brackets appear on next line (vs default)
  * As a result, writing 'else' takes 3 lines (vs default)
