@@ -8,8 +8,8 @@ Code convention rules (proposal):
 * no requirement to document with xml-comments
 
 
-VS options (use defaults):
+VS options:
 * Indent is 4 spaces (vs default)
-* * Breaking a statement into multiple lines adds 1 indents (vs default) **highlighted as a possible change?**
+* * Breaking a statement into multiple lines adds 2 indents **NOT default**
 * curly-brackets appear on next line (vs default)
- * As a result, writing 'else' takes 3 lines (vs default)
+* As a result, writing 'else' takes 3 lines (vs default)
