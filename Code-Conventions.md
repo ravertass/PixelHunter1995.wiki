@@ -10,6 +10,6 @@ Code convention rules (proposal):
 
 VS options:
 * Indent is 4 spaces (vs default)
-* * Breaking a statement into multiple lines adds 2 indents **NOT default**
+* * Breaking a statement into multiple lines adds 1 indents (VS defaults)
 * curly-brackets appear on next line (vs default)
 * As a result, writing 'else' takes 3 lines (vs default)
