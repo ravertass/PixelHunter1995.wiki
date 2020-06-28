@@ -6,6 +6,7 @@ Code convention rules (proposal):
 * Member variables at top of class, static ones at very top
 * Interface's are prefixed with I (ie. IDog)
 * no requirement to document with xml-comments
+* 120 columns
 
 
 VS options:
