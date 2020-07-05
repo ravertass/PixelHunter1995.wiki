@@ -25,6 +25,8 @@ She comes from a family of generations of plumbers.
 
 She might be a key character to get into certain areas with her master keys, or has access to certain ingredients
 
+She also asks the mc-dude "where's my broom?"
+
 ### Club members
 
 * Slacker - the guy/gal who just signed up to have somewhere to hang out
