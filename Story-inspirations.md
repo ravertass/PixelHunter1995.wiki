@@ -32,3 +32,6 @@ She also asks the mc-dude "where's my broom?"
 * Slacker - the guy/gal who just signed up to have somewhere to hang out
 * Nerd - likes fantasy, maybe a bit of LARPing
 * New age enthusiast - collects strange multicolored rocks and minerals; wears weird jewelry; talks about energies and auras
+
+## FMA reference
+dog - Human transformed into a dog, has hair, asks if you want to play. Very creepy, not sad. Can be pet.
