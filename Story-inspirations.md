@@ -18,7 +18,7 @@ Perhaps frame the clubmembers for something, so they are called to the headmaste
 
 ## Characters
 
-# Mario
+### Mario
 A female who is seen fretting and pacing near the toilets, dressed in janitor clothes (marios red clothes). Has a nice mustache.
 When prompted, she tells of how a ring of her was flushed down the toilets, and how it was a heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
 She comes from a family of generations of plumbers.
