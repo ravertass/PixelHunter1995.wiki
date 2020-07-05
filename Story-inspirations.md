@@ -1,5 +1,5 @@
 # Purpose
-Write small ideas or tidbits here that can be used to inspire plot-points, puzzles, etc. Stuff added here doesn't have to be used, so better adding too much than too little.
+Write small ideas or tidbits here that can be used to inspire plot points, puzzles, etc. Stuff added here doesn't have to be used, so better adding too much than too little.
 
 ## Alchemy
 Pretty obvious why this is central to the story, no?
