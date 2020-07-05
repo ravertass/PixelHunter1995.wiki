@@ -14,13 +14,19 @@ Astrology is sometimes tied to the idea of alchemy - some rituals has to be done
 
 ### Astronomy club
 An idea would be to appropriate the astronomy-clubs clubroom, to emulate the stars alignment using their planetarium. Maybe even steal a piece of space-rock they display in a glass-case, for an ingredient that is something "otherworldly".
-Perhaps frame the clubmembers for something, so they are called to the headmaster and the room stands empty and free to use.
+Perhaps frame the club members for something, so they are called to the headmaster and the room stands empty and free to use.
 
 ## Characters
 
 ### Janitor
 A female who is seen fretting and pacing near the toilets, dressed in janitor clothes.
-When prompted, she tells of how a ring of hers was flushed down the toilets, and how it was a heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
+When prompted, she tells of how a ring of her was flushed down the toilets, and how it was a heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
 She comes from a family of generations of plumbers.
 
 She might be a key-character to get into certain areas with her master-keys, or has access to certain ingredients
+
+### Club members
+
+Slacker - the guy/gal who just signed up to have somewhere to hang out
+Nerd - likes fantasy, maybe a bit of LARPing
+New age enthusiast - collects strange multicolored rocks and minerals; wears weird jewelry; talks about energies and auras
