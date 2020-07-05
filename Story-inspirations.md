@@ -1,4 +1,5 @@
-# Write small ideas or tidbits here that can be used to inspire plot-points, puzzles, etc.
+# Purpose
+Write small ideas or tidbits here that can be used to inspire plot-points, puzzles, etc. Stuff added here doesn't have to be used, so better adding too much than too little.
 
 ## Alchemy
 Pretty obvious why this is central to the story, no?
@@ -13,3 +14,11 @@ Astrology is sometimes tied to the idea of alchemy - some rituals has to be done
 
 ### Astronomy club
 An idea would be to appropriate the astronomy-clubs clubroom, to emulate the stars alignment using their planetarium. Maybe even steal a piece of space-rock they display in a glass-case, for an ingredient that is something "otherworldly".
+Perhaps frame the clubmembers for something, so they are called to the headmaster and the room stands empty and free to use.
+
+## Characters
+
+# Mario
+A female who is seen fretting and pacing near the toilets, dressed in janitor clothes (marios red clothes). Has a nice mustache.
+When prompted, she tells of how a ring of her was flushed down the toilets, and how it was a heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
+She comes from a family of generations of plumbers.
