@@ -6,24 +6,24 @@ Pretty obvious why this is central to the story, no?
 
 ### Core tenets
 Alchemy is often described as the quest for immortality.
-In said quest, there are recurring elements that are often named. Alkahest - the universal solvent, Philosophers stone - the elixir of life, and the act of turning lead to gold - transmutation.
+In said quest, there are recurring elements that are often named. Alkahest - the universal solvent, Philosopher's stone - the elixir of life, and the act of turning lead to gold - transmutation.
 
 
 ## Astrology
 Astrology is sometimes tied to the idea of alchemy - some rituals has to be done with the stars in certain alignments, or materials imbued with the moons light, etc.
 
 ### Astronomy club
-An idea would be to appropriate the astronomy-clubs clubroom, to emulate the stars alignment using their planetarium. Maybe even steal a piece of space-rock they display in a glass-case, for an ingredient that is something "otherworldly".
+An idea would be to appropriate the astronomy club's club room, to emulate the star's alignment using their planetarium. Maybe even steal a piece of space rock they display in a glass case, for an ingredient that is something "otherworldly".
 Perhaps frame the club members for something, so they are called to the headmaster and the room stands empty and free to use.
 
 ## Characters
 
 ### Janitor
 A female who is seen fretting and pacing near the toilets, dressed in janitor clothes.
-When prompted, she tells of how a ring of hers was flushed down the toilets, and how it was a heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
+When prompted, she tells of how a ring of hers was flushed down the toilets, and how it was an heirloom that has passed through the family since the First Plumber, each taking an oath to keep it on their person at all times.
 She comes from a family of generations of plumbers.
 
-She might be a key-character to get into certain areas with her master-keys, or has access to certain ingredients
+She might be a key character to get into certain areas with her master keys, or has access to certain ingredients
 
 ### Club members
 
