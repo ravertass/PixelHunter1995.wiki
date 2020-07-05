@@ -32,6 +32,7 @@ She also asks the mc-dude "where's my broom?"
 * Slacker - the guy/gal who just signed up to have somewhere to hang out
 * Nerd - likes fantasy, maybe a bit of LARPing
 * New age enthusiast - collects strange multicolored rocks and minerals; wears weird jewelry; talks about energies and auras
+* Video game nerd - a short, round guy who walks around playing his Game Boy, having a hard time separating games from reality.
 
 ### Paintball club
 
