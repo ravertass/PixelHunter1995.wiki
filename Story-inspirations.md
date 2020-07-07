@@ -8,6 +8,10 @@ Pretty obvious why this is central to the story, no?
 Alchemy is often described as the quest for immortality.
 In said quest, there are recurring elements that are often named. Alkahest - the universal solvent, Philosopher's stone - the elixir of life, and the act of turning lead to gold - transmutation.
 
+## Humorism (medival medecine)
+Need to be balance between värme, köld, våthet och torrhet.
+
+Sjukdomsuppfattning och behandling grundar sig på läran om de fyra vätskorna (latin humor). Var och en av kroppsvätskorna antogs alltså ha en kombination av två egenskaper, vilka hänförde sig till temperatur och fuktighetsgrad. Sålunda var den gula gallan varm och torr, den svarta gallan kall och torr, slemmet kallt och fuktigt, blodet varmt och fuktigt. Om den normala proportionen mellan kroppsvätskorna rubbades, uppkom ett patologiskt tillstånd där någon av de nämnda egenskaperna kom att överväga.
 
 ## Astrology
 Astrology is sometimes tied to the idea of alchemy - some rituals has to be done with the stars in certain alignments, or materials imbued with the moons light, etc.
