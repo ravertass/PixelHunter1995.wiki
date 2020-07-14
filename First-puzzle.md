@@ -1,1 +1,0 @@
-First scene depicts the alchemy club room. There is some chemical lab equipment set up. The main character is asked to fetch some ingredients or perform some other steps of an experiment. This serves as a tutorial of the game interface. The experiment ends in an explosion! This is the inciting incident causing the club to be threatened with losing access to their club room.
