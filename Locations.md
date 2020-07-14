@@ -92,7 +92,7 @@ Perhaps one of the old principals was an alchemist?
 
 ## Old principal's secret alchemy lab
 
-The old principal alchemist had a secret lab!
+The old principal alchemist had a secret lab! Perhaps you can find the [https://github.com/ravertass/PixelHunter1995/wiki/Puzzles#finding-the-emerald-tablet](emerald tablet) here?
 
 ## Secret catacombs under the school
 
