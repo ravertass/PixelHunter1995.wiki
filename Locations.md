@@ -81,3 +81,19 @@ The school library.
 ## Secret part of the school library
 
 Maybe requires a certain key? Or maybe it's located behind a bookcase in the library?
+
+## Principal's room
+
+The principal's room. Contains:
+
+* Photos of old principals.
+
+Perhaps one of the old principals was an alchemist?
+
+## Old principal's secret alchemy lab
+
+The old principal alchemist had a secret lab!
+
+## Secret catacombs under the school
+
+Of course there are secret catacombs under the school. Might connect to the old principal's secret alchemy lab and the secret library room.
