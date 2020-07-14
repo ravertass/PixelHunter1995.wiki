@@ -10,3 +10,66 @@ The alchemy club's room. Contains:
 * Posters with famous alchemists.
 * A make-shift chemistry lab.
 * A window.
+
+## Hallways
+
+Multiple rooms. Hallways within the school.
+
+## Lunch hall
+
+The school's lunch hall.
+
+## Kitchen
+
+The lunch hall kitchen.
+
+## Bathroom
+
+Bathroom with multiple stalls. Perhaps a toilet is clogged up, requiring alkahest to be unclogged.
+
+## Janitor's room
+
+The janitor's room.
+
+## Science teacher's classroom
+
+Contains:
+
+* A fake skeleton.
+* A poster showing human anatomy.
+
+## Chemistry lab
+
+Contains:
+
+* Actual chemistry equipment
+* Chemicals
+
+## Teacher's lounge
+
+Contains:
+
+* A coffee brewer.
+
+## Behind the school
+
+Cool goth kids can stand here and smoke.
+
+## History teacher's classroom
+
+Contains:
+
+* Maps.
+* History books.
+
+## In front of school
+
+The front of the school.
+
+## Entrance hall
+
+The entrance hall.
+
+## Swings
+
+A swingset out in the schoolyard.
