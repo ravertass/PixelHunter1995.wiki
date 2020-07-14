@@ -73,3 +73,11 @@ The entrance hall.
 ## Swings
 
 A swingset out in the schoolyard.
+
+## Library
+
+The school library.
+
+## Secret part of the school library
+
+Maybe requires a certain key? Or maybe it's located behind a bookcase in the library?
