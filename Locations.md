@@ -13,7 +13,9 @@ The alchemy club's room. Contains:
 
 ## Hallways
 
-Multiple rooms. Hallways within the school.
+Multiple rooms. Hallways within the school. Contains:
+
+* Soda vending machine.
 
 ## Lunch hall
 
