@@ -10,6 +10,10 @@ One of the recipes from the old book found by one of the club members.
 
 One of the recipes from the old book found by one of the club members.
 
+## Finding the emerald tablet
+
+Necessary to understand parts of the philosopher's stone recipe, perhaps necessary to make the *prima materia* needed to create the philosopher's stone. Maybe the emerald tablet can be found in [the old principal's secret alchemy lab](https://github.com/ravertass/PixelHunter1995/wiki/Locations#old-principals-secret-alchemy-lab)?
+
 ## Creating the philosopher's stone
 
 One of the recipes from the old book found by one of the club members. The main puzzle of the game.
