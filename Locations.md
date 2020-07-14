@@ -27,7 +27,7 @@ The lunch hall kitchen.
 
 ## Bathroom
 
-Bathroom with multiple stalls. Perhaps a toilet is clogged up, requiring alkahest to be unclogged.
+Bathroom with multiple stalls. A toilet is clogged up and a plumber is working on it.
 
 ## Janitor's room
 
