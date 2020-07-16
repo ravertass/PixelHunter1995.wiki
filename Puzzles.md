@@ -10,6 +10,8 @@ Ingredients:
 * ...
 * A splash of lemon juice
 
+The planetarium in [the astronomy club's room](https://github.com/ravertass/PixelHunter1995/wiki/Locations#astronomy-clubs-room) must be in a certain formation.
+
 ## Creating a homunculus
 
 One of the recipes from the old book found by one of the club members.
@@ -18,6 +20,8 @@ Ingredients:
 * Arm of our Ancestor
 * Grease of the Glutton
 * Ash of Allurement
+
+The planetarium in [the astronomy club's room](https://github.com/ravertass/PixelHunter1995/wiki/Locations#astronomy-clubs-room) must be in a certain formation.
 
 ## Finding the Arm of our Ancestor
 
@@ -49,6 +53,8 @@ Ingredients:
 * Something with wind
 * Something with flame
 * Prima materia
+
+The planetarium in [the astronomy club's room](https://github.com/ravertass/PixelHunter1995/wiki/Locations#astronomy-clubs-room) must be in a certain formation.
 
 ## Finding the Earth of the Elder
 
