@@ -99,3 +99,7 @@ The old principal alchemist had a secret lab! Perhaps you can find the [https://
 ## Secret catacombs under the school
 
 Of course there are secret catacombs under the school. Might connect to the old principal's secret alchemy lab and the secret library room.
+
+## Astronomy club's room
+
+Contains a planetarium in the ceiling.
